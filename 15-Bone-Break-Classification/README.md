@@ -70,7 +70,7 @@ Possible next steps include experimenting with transfer learning (for example, M
 
 ## Repository Contents
 
-- `notebook3f31342792.ipynb` — notebook containing the data preparation, CNN training, and evaluation workflow.
+- `Bone Break Classification Notebook.ipynb` — notebook containing the data preparation, CNN training, and evaluation workflow.
 
 ## Disclaimer
 
