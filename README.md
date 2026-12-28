@@ -1,13 +1,13 @@
-# Data Science & Machine Learning Portfolio [Kaggle]
+# Data Science & Machine Learning Portfolio
 
-Welcome to my Data Science and Machine Learning portfolio!
+A collection of practical projects built while learning and developing skills in **Python, data analysis, machine learning, and deep learning**. This portfolio includes classification, regression, Kaggle competition experiments, and computer-vision projects using image data.
 
-This repository contains projects I have completed while learning and practicing Python, data analysis, and machine learning. Each project explores a different dataset and applies machine learning techniques to solve a real-world-style problem.
+Each project has its own folder with the relevant notebook and, where available, a README describing the objective, dataset, workflow, and results.
 
-## Projects
+## Project Directory
 
 | # | Project | Main Focus |
-|---|---|---|
+|---:|---|---|
 | 01 | [Credit Card Fraud Detection](01-Credit-Card-Fraud-Detection/) | Classification |
 | 02 | [Employee Attrition Prediction](02-Employee-Attrition-Prediction/) | Classification |
 | 03 | [Spaceship Titanic](03-Spaceship-Titanic/) | Classification |
@@ -19,50 +19,60 @@ This repository contains projects I have completed while learning and practicing
 | 09 | [Employee Attrition Prediction — Playground S6E12](09-Employee-Attrition-Playground-S6E12/) | Classification |
 | 10 | [Predicting Loan Payback](10-Predicting-Loan-Payback/) | Classification |
 | 11 | [F1 Pit-Stop Prediction](11-F1-Pit-Stop-Prediction/) | Regression |
-| 12 | [Predict Customer Churn](12-Customer-Churn-Prediction/) | Classification |
+| 12 | [Customer Churn Prediction](12-Customer-Churn-Prediction/) | Classification |
 | 13 | [Backpack Prediction Challenge](13-Backpack-Prediction-Challenge/) | Regression |
+| 14 | [Butterfly Image Classification](14-Butterfly-Image-Classification/) | Computer Vision · CNN |
+| 15 | [Bone Break Classification](15-Bone-Break-Classification/) | Computer Vision · CNN |
 
+## Kaggle Playground Series Results
 
-## Kaggle Playground Series Submissions
+The following projects were developed for Kaggle Playground Series competitions. Scores are shown as **private / public** submission scores recorded for the respective competitions. They are included for reference and are not claims about leaderboard rank.
 
-These four projects use the notebook workflows in their linked folders. The scores are the private and public submission scores provided for each competition. They are not ranking claims.
-
-| Project | Description and approach | Private / public score | Links |
+| Project | Approach | Private / Public Score | Resources |
 |---|---|---:|---|
-| [Predicting Loan Payback](10-Predicting-Loan-Payback/README.md) | Predicts `loan_paid_back` with a scaled Keras dense classifier, median and random-category imputation, and early stopping. | 0.91188 / 0.91163 | [Competition](https://www.kaggle.com/competitions/playground-series-s5e11) · [Notebook](https://www.kaggle.com/code/louisricky/notebook9d5269ee1c?scriptVersionId=388446311) |
-| [F1 Pit-Stop Prediction](11-F1-Pit-Stop-Prediction/README.md) | Predicts the numeric `PitNextLap` target using a Keras dense regressor, categorical encoding, scaling, and early stopping. | 0.76087 / 0.76318 | [Competition](https://www.kaggle.com/competitions/playground-series-s6e5) · [Notebook](https://www.kaggle.com/code/louisricky/notebook407cf5b358?scriptVersionId=388450198) |
-| [Predict Customer Churn](12-Customer-Churn-Prediction/README.md) | Predicts the binary `Churn` target with a Keras dense classifier after mixed-feature preparation and scaling. | 0.90948 / 0.90837 | [Competition](https://www.kaggle.com/competitions/playground-series-s6e3) · [Notebook](https://www.kaggle.com/code/louisricky/notebookd0f20a8fd1?scriptVersionId=388453345) |
-| [Backpack Prediction Challenge](13-Backpack-Prediction-Challenge/README.md) | Predicts backpack `Price` with a Keras dense regressor, encoded and scaled features, and MAE loss. | 39.19398 / 39.40059 | [Competition](https://www.kaggle.com/competitions/playground-series-s5e2) · [Notebook](https://www.kaggle.com/code/louisricky/notebook70453c2317?scriptVersionId=388456823) |
+| [Predicting Loan Payback](10-Predicting-Loan-Payback/) | Scaled Keras dense classifier predicting `loan_paid_back`, with imputation and early stopping. | **0.91188 / 0.91163** | [Competition](https://www.kaggle.com/competitions/playground-series-s5e11) · [Kaggle Notebook](https://www.kaggle.com/code/louisricky/notebook9d5269ee1c?scriptVersionId=388446311) |
+| [F1 Pit-Stop Prediction](11-F1-Pit-Stop-Prediction/) | Keras dense regressor predicting `PitNextLap`, with categorical encoding, scaling, and early stopping. | **0.76087 / 0.76318** | [Competition](https://www.kaggle.com/competitions/playground-series-s6e5) · [Kaggle Notebook](https://www.kaggle.com/code/louisricky/notebook407cf5b358?scriptVersionId=388450198) |
+| [Customer Churn Prediction](12-Customer-Churn-Prediction/) | Keras dense classifier predicting the binary `Churn` target after mixed-feature preprocessing. | **0.90948 / 0.90837** | [Competition](https://www.kaggle.com/competitions/playground-series-s6e3) · [Kaggle Notebook](https://www.kaggle.com/code/louisricky/notebookd0f20a8fd1?scriptVersionId=388453345) |
+| [Backpack Prediction Challenge](13-Backpack-Prediction-Challenge/) | Keras dense regressor predicting backpack `Price`, using encoded and scaled features with MAE loss. | **39.19398 / 39.40059** | [Competition](https://www.kaggle.com/competitions/playground-series-s5e2) · [Kaggle Notebook](https://www.kaggle.com/code/louisricky/notebook70453c2317?scriptVersionId=388456823) |
+
+## Computer Vision Projects
+
+These projects explore image classification with convolutional neural networks (CNNs):
+
+- **[Butterfly Image Classification](14-Butterfly-Image-Classification/)** — a CNN workflow using TensorFlow/Keras, image preprocessing, a training/validation split, early stopping, and multi-class predictions.
+- **[Bone Break Classification](15-Bone-Break-Classification/)** — a 10-class X-ray image-classification experiment. The baseline recorded **22.86% test accuracy** on 140 test images. This result is documented honestly as a limited baseline, not as a medical diagnostic capability.
+
+> **Medical-use notice:** The bone-break project is strictly an educational experiment. It is not a medical device and must not be used for diagnosis or medical decisions.
 
 ## Technologies & Tools
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
-- Kaggle
-- Git & GitHub
+- **Languages:** Python
+- **Data handling:** NumPy, Pandas
+- **Visualization:** Matplotlib, Seaborn
+- **Machine learning:** Scikit-learn
+- **Deep learning:** TensorFlow, Keras
+- **Development:** Jupyter Notebook, Kaggle
+- **Version control:** Git, GitHub
 
-## What I Practice
+## Skills Practiced
 
-- Data cleaning and preprocessing
-- Exploratory Data Analysis (EDA)
-- Data visualization
-- Feature engineering
+- Data inspection, cleaning, and preprocessing
+- Exploratory data analysis (EDA)
+- Data visualization and interpretation
+- Feature engineering and categorical encoding
 - Classification and regression
-- Model training and evaluation
-- Hyperparameter tuning
-- Preparing Kaggle submission files
+- Neural networks and CNN-based image classification
+- Model training, validation, and evaluation
+- Handling class imbalance and missing values
+- Early stopping and basic model tuning
+- Generating Kaggle competition submissions
 
 ## About This Portfolio
 
-I am continuously developing my skills in data science and machine learning through practical projects and experimentation.
+This repository documents my ongoing learning through hands-on data science and machine-learning projects. The projects range from traditional tabular-data models to deep-learning experiments with image data.
 
-Each project includes its own README explaining the objective, workflow, methods, and results.
+I aim to keep improving the quality of my workflows, evaluation methods, and explanations as I take on more challenging projects. Results are presented as recorded, including experiments where model performance is limited.
 
 ---
 
-**Thank you for visiting my portfolio!**
+**Thanks for visiting!**
